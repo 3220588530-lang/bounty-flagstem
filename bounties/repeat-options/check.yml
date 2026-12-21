@@ -1,0 +1,5 @@
+name: Options that can be given more than once
+module: src/flagstem/parser.py
+base: 79a2630
+steps:
+  - run: python check.py repeat-options

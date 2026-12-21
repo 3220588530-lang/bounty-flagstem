@@ -1,0 +1,5 @@
+name: Short options written together
+module: src/flagstem/parser.py
+base: 79a2630
+steps:
+  - run: python check.py short-clusters

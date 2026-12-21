@@ -1,0 +1,5 @@
+name: Flags that can be turned off with `--no-`
+module: src/flagstem/parser.py
+base: 79a2630
+steps:
+  - run: python check.py negatable-flags

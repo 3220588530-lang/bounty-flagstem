@@ -1,0 +1,5 @@
+name: Suggest the closest option for a mistyped name
+module: src/flagstem/parser.py
+base: 79a2630
+steps:
+  - run: python check.py near-miss
